@@ -1,0 +1,11 @@
+{
+  "name": "javascript-practices-of-ate",
+  "version": "1.0.0",
+  "main": "ArrayExamples.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
